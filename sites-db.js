@@ -214,7 +214,6 @@ var SITES_DB = {
   'tinder.com': { bg: '#FFFFFF', fav: 'tinder.com' },
   'mamba.ru': { fav: 'mamba.ru' },
   'teamo.ru': { bg: '#FFFFFF', icon: 44, fav: 'www.teamo.ru' },
-  'kick.com': { bg: '#141414', fav: 'www.kick.com' },
   'nuum.ru': { bg: '#FFFFFF', fav: 'nuum.ru' },
   'plvideo.ru': { bg: '#000000', fav: 'www.plvideo.ru' },
   'hd.kinopoisk.ru': { bg: '#000000', fav: 'hd.kinopoisk.ru' },
