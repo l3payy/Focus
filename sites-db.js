@@ -9,7 +9,7 @@ var SITES_DB = {
   'twitch.tv': { name: 'Twitch', bg: '#FFFFFF', icon: 42, fav: 'www.twitch.tv' },
   'github.com': { name: 'GitHub', bg: '#FFFFFF', icon: 44, fav: 'github.com' },
   'youtube.com': { name: 'YouTube', bg: '#FFFFFF', icon: 41 },
-  'kick.com': { bg: '#000100', icon: 17, fav: 'www.kick.com' },
+  'kick.com': { bg: '#000100', icon: 44, fav: 'kick.com' },
   'youtu.be': { name: 'YouTube', bg: '#FFFFFF', icon: 41 },
   'pinterest.com': { bg: '#FFFFFF', fav: 'www.pinterest.com' },
   'iimg.su': { bg: '#FFFFFF', icon: 44, fav: 'iimg.su' },
