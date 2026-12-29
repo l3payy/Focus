@@ -19,7 +19,7 @@ var SITES_DB = {
   'forum-ru.warthunder.com': { bg: '#E33131', fav: 'forum-ru.warthunder.com' },
   'are.na': { bg: '#FFFFFF', icon: 42, fav: 'are.na' },
   'chatgpt.com': { bg: '#FFFFFF', fav: 'chatgpt.com' },
-  'mail.yandex.ru': { bg: '#FFFFFF', fav: 'www.mail.yandex.ru' },
+  'mail.yandex.ru': { bg: '#FFFFFF', icon: 48, fav: 'www.mail.yandex.ru' },
   'problembo.com': { bg: '#FFFFFF', icon: 48, fav: 'problembo.com' },
   'rutracker.org': { bg: '#FFFFFF', icon: 46, fav: 'www.rutracker.org' },
   'zhurnalus.artlebedev.ru': { bg: '#05FF00', fav: 'zhurnalus.artlebedev.ru' },
